@@ -9,9 +9,9 @@
     "author": "",
     "license": "ISC",
     "dependencies": {
-        "discord.js": "^14.22.0",
-        "dotenv": "^17.2.0",
-        "ini": "^5.0.0",
+        "discord.js": "^14.25.0",
+        "dotenv": "^17.3.0",
+        "ini": "^6.0.0",
         "public-ip": "^8.0.0"
     }
 }
