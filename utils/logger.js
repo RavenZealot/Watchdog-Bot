@@ -66,8 +66,8 @@ module.exports = {
         // 新しいログファイルを作成
         await FS.writeFile(logFilePath, '');
     }
-};
+}
 
 function getLogFilePath(fileName) {
     return PATH.resolve(__dirname, `../${fileName}`);
-};
+}

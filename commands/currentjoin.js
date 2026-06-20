@@ -125,4 +125,4 @@ async function getActiveUsers(logFilePath, target) {
     }
 
     return Array.from(users.values()).filter(Boolean);
-};
+}
